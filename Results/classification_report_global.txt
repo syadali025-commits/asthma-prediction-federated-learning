@@ -2,9 +2,9 @@ Global FedAvg Neural Network
 
               precision    recall  f1-score   support
 
-   No Asthma     0.9570    0.8696    0.9112      1204
-      Asthma     0.8805    0.9610    0.9190      1204
+   No Asthma     0.9526    0.8846    0.9173      1204
+      Asthma     0.8922    0.9560    0.9230      1204
 
-    accuracy                         0.9153      2408
-   macro avg     0.9188    0.9153    0.9151      2408
-weighted avg     0.9188    0.9153    0.9151      2408
+    accuracy                         0.9203      2408
+   macro avg     0.9224    0.9203    0.9202      2408
+weighted avg     0.9224    0.9203    0.9202      2408
